@@ -1,4 +1,4 @@
-📌 Overview
+Overview
 
 This project is a simple GUI-based Calculator built using Python’s Tkinter library.
 Tkinter is Python’s inbuilt library for creating Graphical User Interface (GUI) applications.
